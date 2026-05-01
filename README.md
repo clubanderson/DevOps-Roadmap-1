@@ -165,6 +165,7 @@ Checkout the free Terraform playlist [here](https://www.youtube.com/playlist?lis
 - [Katacoda](https://www.katacoda.com/)
 - [Play with Docker](https://labs.play-with-docker.com/)
 - [Play with Kubernetes](https://labs.play-with-k8s.com/)
+- [KubeStellar Console](https://console.kubestellar.io) - Multi-cluster Kubernetes dashboard with AI-powered operations, real-time observability, and live cluster management capabilities
 
 ## 🤝 Contributing
 Contributions are welcome! Please feel free to submit a Pull Request. For major changes, please open an issue first to discuss what you would like to change.
